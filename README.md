@@ -89,10 +89,6 @@ On the color split, blocking object-name attention removes the sticky prior unde
 
 Details: [`results/visual_counterfact_isolate/`](results/visual_counterfact_isolate/).
 
-### What steering does *not* do
-
-Last-token Gaussian residuals can look like visual robustness, but preference tests show they often write a preferred answer rather than reconstruct a clean visual state. Crossed vectors, gray-image probes, and option-swap tests are documented in [`notes/VC_CDH_RESULTS.md`](notes/VC_CDH_RESULTS.md) and [`notes/STEERING_EXPERIMENTS.md`](notes/STEERING_EXPERIMENTS.md).
-
 ## Repository layout
 
 ```text
