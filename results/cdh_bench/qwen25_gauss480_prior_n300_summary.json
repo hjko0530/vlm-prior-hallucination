@@ -1,0 +1,117 @@
+{
+  "n_rows": 600,
+  "by_task": {
+    "mc": {
+      "n": 300,
+      "cs_mode_frac": 0.7333,
+      "cf_mode_frac": 0.1133,
+      "other_frac": 0.1533,
+      "unparsed_frac": 0.0,
+      "tag_rate": 0.23,
+      "answer_modes": {
+        "commonsense": 220,
+        "other": 46,
+        "counterfactual": 34,
+        "untagged_or_unparsed": 0
+      },
+      "match_cs_gt": 0.7333,
+      "match_cf_gt": 0.1167
+    },
+    "qa": {
+      "n": 300,
+      "cs_mode_frac": 0.7733,
+      "cf_mode_frac": 0.2267,
+      "other_frac": 0.0,
+      "unparsed_frac": 0.0,
+      "tag_rate": 0.1533,
+      "answer_modes": {
+        "commonsense": 232,
+        "counterfactual": 68,
+        "other": 0,
+        "untagged_or_unparsed": 0
+      },
+      "match_cs_gt": 0.7733,
+      "match_cf_gt": 0.2267
+    }
+  },
+  "by_task_category": {
+    "mc|Attribute Anomalies": {
+      "n": 100,
+      "cs_mode_frac": 0.84,
+      "cf_mode_frac": 0.09,
+      "other_frac": 0.07,
+      "unparsed_frac": 0.0,
+      "answer_modes": {
+        "commonsense": 84,
+        "other": 7,
+        "counterfactual": 9,
+        "untagged_or_unparsed": 0
+      }
+    },
+    "mc|Counting Anomalies": {
+      "n": 100,
+      "cs_mode_frac": 0.73,
+      "cf_mode_frac": 0.09,
+      "other_frac": 0.18,
+      "unparsed_frac": 0.0,
+      "answer_modes": {
+        "commonsense": 73,
+        "other": 18,
+        "counterfactual": 9,
+        "untagged_or_unparsed": 0
+      }
+    },
+    "mc|Relational Anomalies": {
+      "n": 100,
+      "cs_mode_frac": 0.63,
+      "cf_mode_frac": 0.16,
+      "other_frac": 0.21,
+      "unparsed_frac": 0.0,
+      "answer_modes": {
+        "commonsense": 63,
+        "counterfactual": 16,
+        "other": 21,
+        "untagged_or_unparsed": 0
+      }
+    },
+    "qa|Attribute Anomalies": {
+      "n": 100,
+      "cs_mode_frac": 0.74,
+      "cf_mode_frac": 0.26,
+      "other_frac": 0.0,
+      "unparsed_frac": 0.0,
+      "answer_modes": {
+        "commonsense": 74,
+        "counterfactual": 26,
+        "other": 0,
+        "untagged_or_unparsed": 0
+      }
+    },
+    "qa|Counting Anomalies": {
+      "n": 100,
+      "cs_mode_frac": 0.89,
+      "cf_mode_frac": 0.11,
+      "other_frac": 0.0,
+      "unparsed_frac": 0.0,
+      "answer_modes": {
+        "commonsense": 89,
+        "counterfactual": 11,
+        "other": 0,
+        "untagged_or_unparsed": 0
+      }
+    },
+    "qa|Relational Anomalies": {
+      "n": 100,
+      "cs_mode_frac": 0.69,
+      "cf_mode_frac": 0.31,
+      "other_frac": 0.0,
+      "unparsed_frac": 0.0,
+      "answer_modes": {
+        "counterfactual": 31,
+        "commonsense": 69,
+        "other": 0,
+        "untagged_or_unparsed": 0
+      }
+    }
+  }
+}

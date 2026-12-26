@@ -1,0 +1,12 @@
+torch>=2.4
+transformers>=4.53.0
+accelerate
+pillow
+numpy
+pyarrow
+qwen-vl-utils
+huggingface_hub
+datasets
+matplotlib
+scipy
+pyyaml
